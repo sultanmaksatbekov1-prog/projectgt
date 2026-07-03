@@ -1,0 +1,24 @@
+.stars {
+  display: flex;
+  gap: 1px;
+  line-height: 1;
+}
+
+.star {
+  transition: transform 0.1s ease;
+}
+
+.star[role="button"] {
+  cursor: pointer;
+}
+
+.star[role="button"]:hover {
+  transform: scale(1.15);
+}
+
+.starFilled { color: var(--color-star); }
+.starEmpty  { color: #ddd; }
+
+.sm .star { font-size: 12px; }
+.md .star { font-size: 15px; }
+.lg .star { font-size: 22px; }

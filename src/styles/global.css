@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600&family=Nunito:wght@400;500;600;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-brand: #1A6B4A;
+  --color-brand-dark: #145C3D;
+  --color-brand-light: #E6F3EE;
+  --color-historical: #7C5C2E;
+  --color-recreation: #1A5D8F;
+
+  --color-bg: #F0EDE6;
+  --color-surface: #ffffff;
+  --color-border: #E4E0D8;
+  --color-border-hover: #C8C4BC;
+
+  --color-text-primary: #1A1A2E;
+  --color-text-secondary: #555;
+  --color-text-muted: #999;
+
+  --color-star: #F59E0B;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 20px;
+
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.16);
+
+  --sidebar-width: 400px;
+  --navbar-height: 60px;
+
+  --transition: 0.2s ease;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+button { cursor: pointer; font-family: inherit; }
+input, textarea, select { font-family: inherit; }
+
+:focus:not(:focus-visible) { outline: none; }
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-border-hover); }
